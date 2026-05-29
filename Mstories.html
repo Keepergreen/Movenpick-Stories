@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Three Stories from the Linen — Mövenpick Jimbaran × Keeper</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@500;600;700;800;900&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --forest:#1C4A36;--forest-deep:#0E2B1E;--forest-mid:#2D6E52;
+  --teal:#4A9E78;--teal-pale:rgba(74,158,120,.10);
+  --gold:#C9A84C;--gold-pale:#F7F0DC;--gold-dim:rgba(201,168,76,.28);
+  --paper:#F6F3ED;--paper-warm:#EDE8DF;
+  --ink:#0F1A14;--ink-mid:#3A4E3E;--ink-soft:#5A6E60;
+  --white:#FFFFFF;
+  --s1-bg:#0D2518;--s1-accent:#4A9E78;
+  --s2-bg:#1A3328;--s2-accent:#4A9E78;
+  --s3-bg:#122B20;--s3-accent:#6BB896;
+}
+html{font-family:'Barlow',sans-serif;background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased;}
+body{max-width:1100px;margin:0 auto;padding:0;}
+
+/* ─── MASTHEAD ─── */
+.masthead{background:var(--forest-deep);padding:44px 72px 40px;position:relative;overflow:hidden;}
+.masthead::after{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold) 0%,transparent 60%);}
+.mast-eyebrow{font-family:'Courier Prime',monospace;font-size:9px;letter-spacing:.26em;text-transform:uppercase;color:rgba(246,243,237,.38);margin-bottom:14px;}
+.mast-title{font-family:'Playfair Display',serif;font-size:clamp(28px,4vw,52px);font-weight:400;color:var(--paper);line-height:1.1;}
+.mast-title em{color:var(--gold);font-style:italic;}
+.mast-sub{font-family:'Barlow',sans-serif;font-size:14px;color:rgba(246,243,237,.50);margin-top:14px;line-height:1.7;max-width:640px;}
+.mast-meta{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap;}
+.mast-pill{font-family:'Courier Prime',monospace;font-size:8.5px;letter-spacing:.15em;text-transform:uppercase;border:1px solid;padding:5px 12px;border-radius:2px;}
+.mast-pill-g{border-color:var(--gold-dim);color:var(--gold);}
+.mast-pill-t{border-color:rgba(74,158,120,.35);color:rgba(139,191,160,.8);}
+
+/* ─── STORY WRAPPER ─── */
+.stories{display:flex;flex-direction:column;gap:0;}
+
+/* ─── SHARED STORY STYLES ─── */
+.story-seq{font-family:'Courier Prime',monospace;font-size:9px;letter-spacing:.26em;text-transform:uppercase;margin-bottom:10px;}
+.story-chapter{font-family:'Playfair Display',serif;font-size:clamp(28px,3.5vw,46px);font-weight:400;line-height:1.1;margin-bottom:22px;}
+.story-lead{font-family:'Barlow',sans-serif;font-size:16px;line-height:1.75;margin-bottom:32px;max-width:680px;}
+.story-body{font-family:'Barlow',sans-serif;font-size:14px;line-height:1.8;max-width:720px;margin-bottom:32px;}
+.stat-row{display:flex;gap:32px;margin-bottom:36px;flex-wrap:wrap;}
+.stat-block{border-left:2px solid;padding-left:16px;}
+.stat-n{font-family:'Playfair Display',serif;font-size:32px;font-weight:700;line-height:1;}
+.stat-u{font-family:'Courier Prime',monospace;font-size:8px;letter-spacing:.14em;text-transform:uppercase;margin:4px 0;}
+.stat-d{font-family:'Barlow',sans-serif;font-size:11.5px;line-height:1.5;}
+.cite-block{border-left:3px solid;padding:14px 18px;margin:28px 0;border-radius:0 4px 4px 0;}
+.cite-text{font-family:'Playfair Display',serif;font-size:15px;line-height:1.55;font-style:italic;margin-bottom:8px;}
+.cite-source{font-family:'Courier Prime',monospace;font-size:8.5px;letter-spacing:.10em;text-transform:uppercase;opacity:.6;}
+.story-link{display:inline-flex;align-items:center;gap:8px;font-family:'Courier Prime',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:1px solid;padding:8px 14px;border-radius:2px;transition:opacity .2s;}
+.story-link:hover{opacity:.75;}
+
+/* ─── STORY 1: CIRCULARITY GAP ─── */
+.s1{background:var(--s1-bg);position:relative;overflow:hidden;}
+.s1::before{content:'01';position:absolute;right:-10px;top:-20px;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:220px;color:rgba(74,158,120,.06);line-height:1;pointer-events:none;user-select:none;}
+.s1-inner{padding:64px 72px;}
+.s1 .story-seq{color:rgba(74,158,120,.55);}
+.s1 .story-chapter{color:#E8F4EC;}
+.s1 .story-lead{color:rgba(232,244,236,.80);}
+.s1 .story-body{color:rgba(232,244,236,.58);}
+.s1 .stat-block{border-color:#4A9E78;}
+.s1 .stat-n{color:#8BBFA0;}
+.s1 .stat-u{color:rgba(139,191,160,.55);}
+.s1 .stat-d{color:rgba(232,244,236,.55);}
+.s1 .cite-block{background:rgba(74,158,120,.08);border-color:#4A9E78;}
+.s1 .cite-text{color:rgba(232,244,236,.80);}
+.s1 .cite-source{color:rgba(139,191,160,.6);}
+.s1 .story-link{border-color:rgba(74,158,120,.40);color:#8BBFA0;}
+
+/* Circularity gap visual */
+.gap-visual{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(74,158,120,.15);border:1px solid rgba(74,158,120,.20);border-radius:6px;overflow:hidden;margin:32px 0;}
+.gap-cell{background:rgba(74,158,120,.05);padding:20px 22px;}
+.gap-cell-label{font-family:'Courier Prime',monospace;font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:rgba(139,191,160,.50);margin-bottom:8px;}
+.gap-cell-val{font-family:'Playfair Display',serif;font-size:26px;font-weight:700;color:#8BBFA0;line-height:1;}
+.gap-cell-desc{font-family:'Barlow',sans-serif;font-size:11px;color:rgba(232,244,236,.45);margin-top:6px;line-height:1.5;}
+
+/* ─── STORY 2: BALI LANDFILL — lighter keeper green ─── */
+.s2{background:var(--s2-bg);position:relative;overflow:hidden;}
+.s2::before{content:'02';position:absolute;right:-10px;top:-20px;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:220px;color:rgba(74,158,120,.07);line-height:1;pointer-events:none;user-select:none;}
+.s2-inner{padding:64px 72px;}
+.s2 .story-seq{color:rgba(107,184,150,.65);}
+.s2 .story-chapter{color:#D8EEE2;}
+.s2 .story-lead{color:rgba(216,238,226,.78);}
+.s2 .story-body{color:rgba(216,238,226,.58);}
+.s2 .stat-block{border-color:#6BB896;}
+.s2 .stat-n{color:#8ECFAE;}
+.s2 .stat-u{color:rgba(142,207,174,.55);}
+.s2 .stat-d{color:rgba(216,238,226,.55);}
+.s2 .cite-block{background:rgba(74,158,120,.10);border-color:#6BB896;}
+.s2 .cite-text{color:rgba(216,238,226,.82);}
+.s2 .cite-source{color:rgba(142,207,174,.6);}
+.s2 .story-link{border-color:rgba(107,184,150,.40);color:#8ECFAE;}
+
+/* Landfill urgency strip */
+.urgency-strip{display:flex;gap:8px;margin:28px 0;align-items:stretch;}
+.urgency-item{flex:1;padding:16px 14px;border:1px solid rgba(107,184,150,.22);border-radius:4px;background:rgba(74,158,120,.07);}
+.urgency-label{font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#8ECFAE;margin-bottom:4px;}
+.urgency-text{font-family:'Barlow',sans-serif;font-size:10.5px;color:rgba(216,238,226,.48);line-height:1.5;}
+
+/* ─── STORY 3: HUMAN IMPACT — deeper keeper green ─── */
+.s3{background:var(--s3-bg);position:relative;overflow:hidden;}
+.s3::before{content:'03';position:absolute;right:-10px;top:-20px;font-family:'Barlow Condensed',sans-serif;font-weight:900;font-size:220px;color:rgba(74,158,120,.07);line-height:1;pointer-events:none;user-select:none;}
+.s3-inner{padding:64px 72px;}
+.s3 .story-seq{color:rgba(107,184,150,.60);}
+.s3 .story-chapter{color:#DFF0E7;}
+.s3 .story-lead{color:rgba(223,240,231,.78);}
+.s3 .story-body{color:rgba(223,240,231,.58);}
+.s3 .stat-block{border-color:#5BAE8A;}
+.s3 .stat-n{color:#82C8A4;}
+.s3 .stat-u{color:rgba(130,200,164,.55);}
+.s3 .stat-d{color:rgba(223,240,231,.55);}
+.s3 .cite-block{background:rgba(74,158,120,.09);border-color:#5BAE8A;}
+.s3 .cite-text{color:rgba(223,240,231,.82);}
+.s3 .cite-source{color:rgba(130,200,164,.6);}
+.s3 .story-link{border-color:rgba(91,174,138,.40);color:#82C8A4;}
+
+/* People cards */
+.people-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0;}
+.person-card{background:rgba(74,158,120,.08);border:1px solid rgba(91,174,138,.20);border-radius:4px;padding:16px 14px;}
+.person-org{font-family:'Courier Prime',monospace;font-size:7.5px;letter-spacing:.16em;text-transform:uppercase;color:rgba(130,200,164,.52);margin-bottom:6px;}
+.person-name{font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:#82C8A4;line-height:1.2;margin-bottom:8px;}
+.person-items{font-family:'Playfair Display',serif;font-size:24px;font-weight:700;color:rgba(223,240,231,.72);line-height:1;}
+.person-unit{font-family:'Courier Prime',monospace;font-size:7.5px;letter-spacing:.12em;text-transform:uppercase;color:rgba(130,200,164,.42);margin:4px 0 8px;}
+.person-desc{font-family:'Barlow',sans-serif;font-size:10px;color:rgba(223,240,231,.42);line-height:1.5;font-style:italic;}
+
+/* ─── CODA ─── */
+.coda{background:var(--forest);padding:52px 72px;position:relative;overflow:hidden;}
+.coda::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold) 0%,transparent 50%);}
+.coda-title{font-family:'Playfair Display',serif;font-size:clamp(22px,3vw,36px);font-weight:400;font-style:italic;color:var(--paper);line-height:1.3;max-width:680px;margin-bottom:24px;}
+.coda-title em{color:var(--gold);font-style:normal;}
+.coda-body{font-family:'Barlow',sans-serif;font-size:13.5px;color:rgba(246,243,237,.55);line-height:1.8;max-width:720px;margin-bottom:32px;}
+.coda-links{display:flex;gap:14px;flex-wrap:wrap;}
+.coda-link{font-family:'Courier Prime',monospace;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-dim);padding:8px 16px;text-decoration:none;border-radius:2px;}
+.coda-link:hover{opacity:.75;}
+
+/* footer */
+.pg-footer{background:var(--forest-deep);padding:24px 72px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+.footer-note{font-family:'Courier Prime',monospace;font-size:8px;letter-spacing:.06em;color:rgba(246,243,237,.25);line-height:1.8;}
+
+/* ════════════════════════════════════════
+   SOCIAL CAPTION PANELS
+════════════════════════════════════════ */
+.social-panel{background:var(--paper-warm);border-top:1px solid rgba(28,74,54,.12);}
+.social-panel-inner{padding:40px 72px;}
+.social-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px;flex-wrap:wrap;gap:12px;}
+.social-label{font-family:'Courier Prime',monospace;font-size:8.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--forest-mid);background:rgba(74,158,120,.10);border:1px solid rgba(74,158,120,.25);padding:5px 12px;border-radius:2px;}
+.social-title{font-family:'Barlow Condensed',sans-serif;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);}
+.social-tabs{display:flex;gap:0;border:1px solid rgba(28,74,54,.18);border-radius:4px;overflow:hidden;margin-bottom:24px;}
+.social-tab{font-family:'Courier Prime',monospace;font-size:8px;letter-spacing:.14em;text-transform:uppercase;padding:8px 16px;cursor:pointer;border:none;background:transparent;color:var(--ink-soft);transition:all .15s;border-right:1px solid rgba(28,74,54,.18);}
+.social-tab:last-child{border-right:none;}
+.social-tab.active{background:var(--forest);color:var(--paper);}
+.social-tab-content{display:none;}
+.social-tab-content.active{display:block;}
+.caption-box{background:var(--white);border:1px solid rgba(28,74,54,.12);border-radius:4px;padding:22px 24px;margin-bottom:14px;}
+.caption-platform{font-family:'Courier Prime',monospace;font-size:7.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--teal);margin-bottom:10px;}
+.caption-text{font-family:'Barlow',sans-serif;font-size:13px;line-height:1.75;color:var(--ink-mid);white-space:pre-line;}
+.caption-hashtags{font-family:'Barlow',sans-serif;font-size:11.5px;color:var(--teal);margin-top:10px;line-height:1.8;}
+.caption-note{font-family:'Barlow',sans-serif;font-size:10.5px;font-style:italic;color:var(--ink-soft);margin-top:10px;padding-top:10px;border-top:1px solid rgba(28,74,54,.08);}
+.copy-btn{font-family:'Courier Prime',monospace;font-size:7.5px;letter-spacing:.14em;text-transform:uppercase;background:transparent;border:1px solid rgba(28,74,54,.22);color:var(--ink-soft);padding:5px 10px;border-radius:2px;cursor:pointer;float:right;margin-top:-2px;transition:all .15s;}
+.copy-btn:hover{background:var(--forest);color:var(--paper);border-color:var(--forest);}
+.copy-btn.copied{background:var(--teal);color:var(--white);border-color:var(--teal);}
+.social-guidance{background:rgba(74,158,120,.06);border:1px solid rgba(74,158,120,.18);border-radius:4px;padding:18px 20px;margin-top:8px;}
+.guidance-title{font-family:'Barlow Condensed',sans-serif;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--forest-mid);margin-bottom:10px;}
+.guidance-row{display:flex;gap:8px;margin-bottom:6px;align-items:flex-start;}
+.guidance-dot{width:4px;height:4px;background:var(--teal);border-radius:50%;flex-shrink:0;margin-top:6px;}
+.guidance-text{font-family:'Barlow',sans-serif;font-size:11.5px;color:var(--ink-soft);line-height:1.6;}
+
+/* ─── SOCIAL PANEL divider line ─── */
+.social-divider{height:4px;background:linear-gradient(90deg,var(--teal) 0%,rgba(74,158,120,.12) 100%);}
+
+/* ─── USAGE GUIDE ─── */
+.usage-guide{background:var(--forest-deep);padding:48px 72px;}
+.usage-eyebrow{font-family:'Courier Prime',monospace;font-size:9px;letter-spacing:.26em;text-transform:uppercase;color:rgba(74,158,120,.55);margin-bottom:16px;}
+.usage-title{font-family:'Playfair Display',serif;font-size:clamp(22px,2.5vw,30px);font-weight:400;color:var(--paper);margin-bottom:28px;line-height:1.2;}
+.usage-title em{color:var(--gold);font-style:italic;}
+.usage-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:32px;}
+.usage-card{background:rgba(74,158,120,.07);border:1px solid rgba(74,158,120,.18);border-radius:4px;padding:20px 18px;}
+.usage-card-title{font-family:'Barlow Condensed',sans-serif;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#8BBFA0;margin-bottom:12px;}
+.usage-card-body{font-family:'Barlow',sans-serif;font-size:11.5px;color:rgba(232,244,236,.50);line-height:1.7;}
+.usage-card-body strong{color:rgba(232,244,236,.75);font-weight:600;}
+
+@media(max-width:900px){
+  .masthead,.s1-inner,.s2-inner,.s3-inner,.coda,.pg-footer,.social-panel-inner,.usage-guide{padding-left:28px;padding-right:28px;}
+  .gap-visual{grid-template-columns:1fr;}
+  .urgency-strip{flex-wrap:wrap;}
+  .people-grid{grid-template-columns:repeat(2,1fr);}
+  .usage-grid{grid-template-columns:1fr;}
+}
+@media(max-width:500px){
+  .people-grid{grid-template-columns:1fr;}
+}
+</style>
+</head>
+<body>
+
+<div class="masthead">
+  <div class="mast-eyebrow">Mövenpick Resort Jimbaran Bali · Keeper · April 2026</div>
+  <div class="mast-title">Three Stories<br>from the <em>Linen</em></div>
+  <div class="mast-sub">How Mövenpick Resort Jimbaran Bali turned 2,625 items of used linen into a model for what responsible hospitality looks like — for the planet, for Bali, and for the people who needed them most.</div>
+  <div class="mast-meta">
+    <span class="mast-pill mast-pill-g">Stakeholders · Social · Internal</span>
+    <span class="mast-pill mast-pill-t">Circularity · Bali · Community</span>
+  </div>
+</div>
+
+<div class="stories">
+
+<!-- ══════════════════════════════════════════════════
+     STORY 1 — THE CIRCULARITY GAP
+══════════════════════════════════════════════════ -->
+<div class="s1">
+  <div class="s1-inner">
+    <div class="story-seq">Story 01 · The Bigger Picture</div>
+    <div class="story-chapter">We Are Using<br>1.8 Planets.<br>We Only Have One.</div>
+    <div class="story-lead">
+      Two reports frame what Mövenpick did in April. The Circularity Gap Report 2026 confirmed that the global circularity rate has now fallen to just 6.9% — meaning 93% of all materials are never cycled back into the economy. Earth Overshoot Day 2025, calculated by Global Footprint Network, found humanity is using nature 1.8 times faster than the planet can regenerate. Hospitality textiles sit squarely inside both gaps. Mövenpick Resort Jimbaran Bali decided to be part of closing them.
+    </div>
+
+    <div class="gap-visual">
+      <div class="gap-cell">
+        <div class="gap-cell-label">Global circularity rate</div>
+        <div class="gap-cell-val">6.9%</div>
+        <div class="gap-cell-desc">Of materials entering the global economy come from secondary (recycled/reused) sources. Down from 9.1% in 2018. Source: Circularity Gap Report 2025, cited in CGR 2026.</div>
+      </div>
+      <div class="gap-cell">
+        <div class="gap-cell-label">Materials from virgin sources</div>
+        <div class="gap-cell-val">~93%</div>
+        <div class="gap-cell-desc">Of materials entering the global economy are extracted fresh — never recycled or reused. Source: Circularity Gap Report 2026.</div>
+      </div>
+      <div class="gap-cell">
+        <div class="gap-cell-label">Textile fibre-to-fibre recycling</div>
+        <div class="gap-cell-val">&lt;1%</div>
+        <div class="gap-cell-desc">Of textile material is recycled back into new clothing or fibre. The vast majority ends in landfill, incineration, or downcycled industrial use. Source: Ellen MacArthur Foundation / industry data.</div>
+      </div>
+      <div class="gap-cell">
+        <div class="gap-cell-label">This programme's linen</div>
+        <div class="gap-cell-val">100%</div>
+        <div class="gap-cell-desc">Of items diverted from disposal into active community use. Zero to landfill. Zero incinerated.</div>
+      </div>
+    </div>
+
+    <div class="story-body">
+      Every hotel generates textile waste. Linen reaches end-of-service life through natural wear, minor staining, or superseded stock. The default path is disposal — either to landfill or, in the better case, industrial rag. The Circularity Gap Report 2026 frames this within the global Value Gap: €25.4 trillion in avoidable economic value lost annually to linear, take-make-waste practices. Meanwhile, Earth Overshoot Day 2025 confirmed humanity is consuming 1.8 times what the planet can regenerate. Materials that still have value are treated as waste simply because a circular alternative hasn't been made easy.
+      <br><br>
+      Keeper's role is to make that alternative easy. In April 2026, Mövenpick Resort Jimbaran Bali chose to close that gap through direct, material action — physically keeping 1,082 kg of textiles in use, in Bali, in the hands of people who needed them. That is what circularity actually looks like: not a policy, not a report, but a van of sheets arriving at a women's shelter.
+    </div>
+
+    <div class="stat-row">
+      <div class="stat-block">
+        <div class="stat-n">1,082 kg</div>
+        <div class="stat-u">textile kept in circulation</div>
+        <div class="stat-d">From this single programme alone.</div>
+      </div>
+      <div class="stat-block">
+        <div class="stat-n">532 kg</div>
+        <div class="stat-u">CO₂e avoided</div>
+        <div class="stat-d">Versus landfill disposal pathway.</div>
+      </div>
+    </div>
+
+    <div class="cite-block">
+      <div class="cite-text">"Earth Overshoot Day falling on July 24th means that humanity is currently using nature 1.8 times faster than Earth's ecosystems can regenerate."</div>
+      <div class="cite-source">Global Footprint Network · Earth Overshoot Day Press Release · July 24, 2025 · overshoot.footprintnetwork.org</div>
+    </div>
+
+    <a href="https://www.circularity-gap.world" class="story-link" target="_blank" rel="noopener">Read the Circularity Gap Report →</a>
+  </div>
+</div>
+
+<!-- STORY 1 SOCIAL PANEL -->
+<div class="social-divider"></div>
+<div class="social-panel">
+  <div class="social-panel-inner">
+    <div class="social-header">
+      <div class="social-title">Story 01 · Ready-to-Post Captions</div>
+      <span class="social-label">Social &amp; Internal</span>
+    </div>
+    <div class="social-tabs">
+      <button class="social-tab active" onclick="switchTab(this,'s1-insta')">Instagram</button>
+      <button class="social-tab" onclick="switchTab(this,'s1-linkedin')">LinkedIn</button>
+      <button class="social-tab" onclick="switchTab(this,'s1-internal')">Internal / Owners</button>
+    </div>
+
+    <div id="s1-insta" class="social-tab-content active">
+      <div class="caption-box">
+        <div class="caption-platform">Instagram · Feed Post</div>
+        <button class="copy-btn" onclick="copyCaption(this)">Copy</button>
+        <div class="caption-text">Only 6.9% of materials used globally ever make it back into the economy.
+
+The rest — over 92% — is extracted, used once, and gone.
+
+This April, we chose differently.
+
+2,625 items of linen. 1,082 kg of textiles. Zero to landfill.
+
+Every sheet, every towel found a new home — with women rebuilding their lives, children being educated out of poverty, families in our own community.
+
+That's what real circularity looks like. Not a target. A decision.</div>
+        <div class="caption-hashtags">#MovenpickBali #CircularEconomy #ResponsibleHospitality #KeeperGreen #Sustainability #BaliLife #ZeroWaste #ESG #ImpactMatters</div>
+        <div class="caption-note">Pair with: programme overview image or infographic showing the 6.9% stat. Tag @keepergreen if available.</div>
+      </div>
+    </div>
+
+    <div id="s1-linkedin" class="social-tab-content">
+      <div class="caption-box">
+        <div class="caption-platform">LinkedIn · Article-style Post</div>
+        <button class="copy-btn" onclick="copyCaption(this)">Copy</button>
+        <div class="caption-text">The Circularity Gap Report 2026 confirmed what many in our industry already sense: the global economy is now only 6.9% circular — meaning 93% of materials are never cycled back. Earth Overshoot Day 2025 (Global Footprint Network) found humanity is using nature 1.8 times faster than the planet can regenerate.
+
+Hospitality textiles are part of that problem. Used linen has traditionally had one destination: disposal.
+
+This April, Mövenpick Resort Jimbaran Bali did something different.
+
+Working with Keeper, we redirected 2,625 items of end-of-service linen — 1,082 kg of textiles — away from Bali's already-strained waste infrastructure, and into the hands of five community organisations that needed them.
+
+The result: 532 kg of CO₂e avoided. IDR 24.3 million in community in-kind value. Zero items to landfill.
+
+This is what we mean when we talk about putting sustainability commitments into practice. Not reporting on it. Doing it.
+
+We're proud of this programme and proud of the partnership with Keeper that made it possible.</div>
+        <div class="caption-hashtags">#CircularEconomy #Sustainability #HospitalityLeadership #ESG #ResponsibleBusiness #Bali #MovenpickResorts</div>
+        <div class="caption-note">Works as a standalone post or as an article intro with the full impact report linked. Tag team members involved.</div>
+      </div>
+    </div>
+
+    <div id="s1-internal" class="social-tab-content">
+      <div class="caption-box">
+        <div class="caption-platform">Internal Communication · Staff &amp; Owners Briefing</div>
+        <button class="copy-btn" onclick="copyCaption(this)">Copy</button>
+        <div class="caption-text">Team — something worth sharing.
+
+This April, our property took part in a programme that we think speaks directly to why many of us are proud to work in hospitality.
+
+The global circularity rate — the share of materials that actually get reused — sits at just 6.9%. Most of what is made ends as waste. Our old linen was heading the same way.
+
+Instead, in partnership with Keeper, we diverted 2,625 items — 1,082 kg of textiles — away from disposal and into the Bali community: women's shelters, children's education programmes, and families identified by village elders as living without basic necessities.
+
+532 kg of CO₂e avoided. Every item placed with care.
+
+This is a genuine point of pride for our team and our owners. Thank you to everyone involved in making it happen — from housekeeping to management. This was a team effort.</div>
+        <div class="caption-note">Suitable for internal newsletter, team WhatsApp, owner update email, or all-staff briefing. Add the name of the GM or sustainability lead as sign-off.</div>
+      </div>
+
+      <div class="social-guidance">
+        <div class="guidance-title">Owner Talking Points — Story 01</div>
+        <div class="guidance-row"><div class="guidance-dot"></div><div class="guidance-text"><strong>ESG positioning:</strong> This programme directly supports Mövenpick / Accor's global sustainability commitments with measurable, on-property outcomes — not group-level offsets.</div></div>
+        <div class="guidance-row"><div class="guidance-dot"></div><div class="guidance-text"><strong>Cost-neutral:</strong> No significant operational cost. Keeper facilitates logistics and placement. The value is in the outcome, not the overhead.</div></div>
+        <div class="guidance-row"><div class="guidance-dot"></div><div class="guidance-text"><strong>Replicable:</strong> This is a model that scales. April 2026 was one programme. This can become standard operating practice.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     STORY 2 — BALI LANDFILL CRISIS
+══════════════════════════════════════════════════ -->
+<div class="s2">
+  <div class="s2-inner">
+    <div class="story-seq">Story 02 · The Local Emergency</div>
+    <div class="story-chapter">Bali Has a Trash Crisis.<br>And Mövenpick<br>Is Choosing a Different Path.</div>
+    <div class="story-lead">
+      Bali's largest landfill — Suwung — has been in a prolonged, contested closure process for years. After multiple failed closure deadlines, organic waste was banned from April 2026, with full shutdown mandated for August 2026. Tourism generates millions of tonnes of waste annually, and the infrastructure to manage it is failing. Every item a hotel sends to landfill is not an abstract environmental statistic. It is a physical burden on a real place already struggling.
+    </div>
+
+    <div class="urgency-strip">
+      <div class="urgency-item">
+        <div class="urgency-label">Suwung Closing</div>
+        <div class="urgency-text">Bali's primary landfill is in a phased shutdown — organic waste banned from April 2026, full closure mandated August 2026 — after years of failed deadlines and mounting pressure.</div>
+      </div>
+      <div class="urgency-item">
+        <div class="urgency-label">Tourism Pressure</div>
+        <div class="urgency-text">Bali welcomed over 7 million international visitors in 2025 — a record. Hospitality is one of the largest contributors to the island's waste load.</div>
+      </div>
+      <div class="urgency-item">
+        <div class="urgency-label">No Easy Out</div>
+        <div class="urgency-text">With landfill capacity gone, waste either accumulates in illegal sites, is burned — releasing toxic emissions — or remains unprocessed.</div>
+      </div>
+    </div>
+
+    <div class="story-body">
+      Suwung's story is a slow-moving crisis. After decades of open dumping — standing over 10 storeys tall across 32 hectares — Indonesia's central government finally issued enforcement orders in 2025. The landfill has missed multiple closure deadlines (December 2025, February 2026, April 2026), with each extension exposing the same hard truth: Bali produces more than 4,000 tonnes of waste per day and lacks the infrastructure to process it without the landfill. Residents near the site have long reported fires, flooding, and health impacts. The closure is not resolved — it is still being fought.
+      <br><br>
+      What makes the Mövenpick programme significant in this context is timing and place. This is not a hotel in a city with robust recycling infrastructure. This is Bali in 2026 — a place where the waste system is under acute, documented stress. Mövenpick's decision to divert 1,082 kg of textiles from the waste stream wasn't just good sustainability practice. In this context, it was a directly meaningful act — one less burden on an island already stretched to its limits.
+      <br><br>
+      Mövenpick Resort Jimbaran Bali is demonstrating what leadership looks like when local context is taken seriously. Not waiting for policy to catch up. Acting now.
+    </div>
+
+    <div class="cite-block">
+      <div class="cite-text">"The closure of Suwung has been postponed repeatedly — from December 2025 to February 2026, then April, and now August 1, 2026. Each extension has cited the same constraint: Bali lacks the infrastructure to process more than 1,000 tonnes of waste generated daily."</div>
+      <div class="cite-source">The Diplomat · "A Good Ban, Done Wrong" · April 2026</div>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat-block">
+        <div class="stat-n">Zero</div>
+        <div class="stat-u">items sent to Bali's waste stream</div>
+        <div class="stat-d">From this programme. Every item found a community home.</div>
+      </div>
+      <div class="stat-block">
+        <div class="stat-n">1 tonne+</div>
+        <div class="stat-u">kept off local disposal infrastructure</div>
+        <div class="stat-d">In an island already in waste crisis.</div>
+      </div>
+    </div>
+
+    <a href="https://thediplomat.com/2026/04/a-good-ban-done-wrong-how-to-accelerate-lasting-and-just-solutions-amid-balis-waste-crisis/" class="story-link" target="_blank" rel="noopener">Read: Bali Waste Crisis — The Diplomat →</a>
+  </div>
+</div>
+
+<!-- STORY 2 SOCIAL PANEL -->
+<div class="social-divider"></div>
+<div class="social-panel">
+  <div class="social-panel-inner">
+    <div class="social-header">
+      <div class="social-title">Story 02 · Ready-to-Post Captions</div>
+      <span class="social-label">Social &amp; Internal</span>
+    </div>
+    <div class="social-tabs">
+      <button class="social-tab active" onclick="switchTab(this,'s2-insta')">Instagram</button>
+      <button class="social-tab" onclick="switchTab(this,'s2-linkedin')">LinkedIn</button>
+      <button class="social-tab" onclick="switchTab(this,'s2-internal')">Internal / Owners</button>
+    </div>
+
+    <div id="s2-insta" class="social-tab-content active">
+      <div class="caption-box">
+        <div class="caption-platform">Instagram · Feed Post</div>
+        <button class="copy-btn" onclick="copyCaption(this)">Copy</button>
+        <div class="caption-text">Bali is in the middle of a waste crisis.
+
+Its largest landfill — Suwung — is being shut down after decades of operating beyond capacity. The island produces over 4,000 tonnes of waste per day. Infrastructure is struggling to keep up.
+
+We know this because we're here. We live in this community.
+
+This April, we kept over a tonne of textiles out of Bali's waste stream entirely — redirected to people in the community who needed them.
+
+It's one programme. It's not a solution to a decades-long problem.
+
+But it's the choice we made. And we'll keep making it.</div>
+        <div class="caption-hashtags">#MovenpickBali #BaliWaste #ResponsibleTourism #CircularEconomy #KeeperGreen #HospitalityForGood #Bali #Sustainability</div>
+        <div class="caption-note">Pair with: aerial of Bali coastline, resort grounds, or community delivery image. Honest tone works well here — avoid overly polished visuals.</div>
+      </div>
+    </div>
+
+    <div id="s2-linkedin" class="social-tab-content">
+      <div class="caption-box">
+        <div class="caption-platform">LinkedIn · Industry-facing Post</div>
+        <button class="copy-btn" onclick="copyCaption(this)">Copy</button>
+        <div class="caption-text">A note for anyone in hospitality operating in Bali.
+
+Bali's Suwung landfill — the island's largest — has been in a contested, multi-year closure process. Organic waste was banned from the site in April 2026. Full closure is mandated for August 2026. The island produces over 4,000 tonnes of waste daily and lacks the infrastructure to replace what Suwung absorbed.
+
+This is the operating context. It matters.
+
+In April 2026, Mövenpick Resort Jimbaran Bali worked with Keeper to divert over 1,082 kg of end-of-service linen away from Bali's waste stream — placing every item into the hands of community organisations that needed them.
+
+Zero to landfill. Zero incinerated.
+
+Sustainability commitments that ignore local context are incomplete. Bali's waste crisis is documented, ongoing, and urgent. The question for every operator here is: are you part of the pressure, or part of a different path?
+
+We chose a different path.</div>
+        <div class="caption-hashtags">#Bali #HospitalityLeadership #WasteManagement #CircularEconomy #ESG #SustainableHospitality #MovenpickResorts</div>
+        <div class="caption-note">Strong post for GMs, sustainability managers, and owners to share directly. Industry-facing — positions Mövenpick as thoughtful and locally embedded.</div>
+      </div>
+    </div>
+
+    <div id="s2-internal" class="social-tab-content">
+      <div class="caption-box">
+        <div class="caption-platform">Internal Communication · Staff &amp; Owners Briefing</div>
+        <button class="copy-btn" onclick="copyCaption(this)">Copy</button>
+        <div class="caption-text">A note on why this programme matters locally.
+
+Bali's waste situation is something all of us who live and work here are aware of. Suwung — the island's main landfill — is being shut down. The infrastructure to replace it is not yet fully in place. The island produces over 4,000 tonnes of waste every day.
+
+Every tonne of waste that doesn't have a destination is a problem for Bali. That includes textiles from hotels.
+
+This April, our linen programme kept more than a tonne of textiles out of that stream. Not by offsetting it elsewhere — by redirecting it into community use, right here on the island.
+
+This is the kind of action that matters at a local level. It reflects what we believe our role in Bali should be — not just as a resort, but as a member of this community.
+
+Thank you to the team who made this happen.</div>
+        <div class="caption-note">Ideal for sharing at a team briefing or within an owner update. Grounding and local — speaks to staff who live in Bali and understand the context.</div>
+      </div>
+
+      <div class="social-guidance">
+        <div class="guidance-title">Owner Talking Points — Story 02</div>
+        <div class="guidance-row"><div class="guidance-dot"></div><div class="guidance-text"><strong>Risk context:</strong> Bali's waste infrastructure is under documented stress. Operating here without active diversion programmes creates real reputational and regulatory exposure as enforcement tightens.</div></div>
+        <div class="guidance-row"><div class="guidance-dot"></div><div class="guidance-text"><strong>Ahead of regulation:</strong> Indonesia's enforcement of waste law is accelerating. This programme puts Mövenpick on the right side of that trajectory before it becomes mandatory.</div></div>
+        <div class="guidance-row"><div class="guidance-dot"></div><div class="guidance-text"><strong>Community legitimacy:</strong> Being seen to act on Bali's local challenges — not just global ESG targets — builds genuine goodwill with the community we depend on.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     STORY 3 — HUMAN IMPACT
+══════════════════════════════════════════════════ -->
+<div class="s3">
+  <div class="s3-inner">
+    <div class="story-seq">Story 03 · The Human Reality</div>
+    <div class="story-chapter">2,625 Items.<br>2,625 Reasons<br>It Matters.</div>
+    <div class="story-lead">
+      Behind every number in this report is a person. A woman rebuilding her life in a shelter. A child sleeping in a home that now has proper bedding. A family in a Balinese village receiving something they could not otherwise afford. This is the part of circular economy that doesn't always make it into the reports.
+    </div>
+
+    <div class="people-grid">
+      <div class="person-card">
+        <div class="person-org">PKP Women Safe House</div>
+        <div class="person-name">Women rebuilding after divorce</div>
+        <div class="person-items">1,010</div>
+        <div class="person-unit">items received</div>
+        <div class="person-desc">38.5% of total allocation. Shelter, skills training, and now — proper linen.</div>
+      </div>
+      <div class="person-card">
+        <div class="person-org">Bali Children Project</div>
+        <div class="person-name">Children escaping poverty</div>
+        <div class="person-items">955</div>
+        <div class="person-unit">items received</div>
+        <div class="person-desc">Education &amp; child protection. Now with bedding that belonged to a five-star resort.</div>
+      </div>
+      <div class="person-card">
+        <div class="person-org">Bali Life Foundation</div>
+        <div class="person-name">Orphaned &amp; street-connected youth</div>
+        <div class="person-items">525</div>
+        <div class="person-unit">items received</div>
+        <div class="person-desc">Abandoned children. A home. Now with linen to sleep under.</div>
+      </div>
+      <div class="person-card" style="background:rgba(74,158,120,.10);border-color:rgba(91,174,138,.22);">
+        <div class="person-org" style="color:rgba(130,200,164,.52);">Cemagi Banjar · Guided by village elders</div>
+        <div class="person-name" style="color:#82C8A4;">One family. Living with nothing.</div>
+        <div class="person-items" style="color:rgba(223,240,231,.72);">33</div>
+        <div class="person-unit" style="color:rgba(130,200,164,.42);">items · directed by Banjar elders</div>
+        <div class="person-desc" style="color:rgba(223,240,231,.42);">The most direct act of this programme. Not a programme. A decision made by community elders about one family's need.</div>
+      </div>
+    </div>
+
+    <div class="story-body">
+      In Balinese culture, the banjar — the local community governance unit — is the living structure of mutual care. When the elders of Cemagi directed 33 items of linen to a single family identified as living without basic necessities, they were exercising a form of social intelligence that no corporate ESG framework has ever invented. They knew who needed it. They made it happen. Mövenpick made that possible.
+      <br><br>
+      This is what makes the Keeper-Mövenpick model different. It is not just diversion from landfill — it is placement into meaning. The 102 items that reached Bali Street Mums arrived at a safe house where mothers and children are being rescued from trafficking. The 955 items at Bali Children Project landed in spaces where children who had nothing are being educated out of poverty. The linen from a Mövenpick resort bedroom became part of a life being rebuilt.
+      <br><br>
+      The IDR 24.3 million in adjusted in-kind value is not a commercial transaction. It is an expression of what these items were worth to the people who received them — dignity, warmth, the material baseline that most people take for granted. And it started with Mövenpick making a different choice about what end-of-life means.
+    </div>
+
+    <div class="cite-block">
+      <div class="cite-text">"The most direct expression of the programme's human intent was 33 items of linen directed by the elders of Cemagi Banjar to a single family living with nothing — following the traditional Balinese structure of community care."</div>
+      <div class="cite-source">Keeper · ESG Impact Report · Mövenpick Resort Jimbaran Bali · April 2026</div>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat-block">
+        <div class="stat-n">5</div>
+        <div class="stat-u">distinct community pathways</div>
+        <div class="stat-d">Women · children · street families · a single village family.</div>
+      </div>
+      <div class="stat-block">
+        <div class="stat-n">IDR 24.3M</div>
+        <div class="stat-u">in-kind social value</div>
+        <div class="stat-d">Adjusted donation value. Nil commercial sale.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- STORY 3 SOCIAL PANEL -->
+<div class="social-divider"></div>
+<div class="social-panel">
+  <div class="social-panel-inner">
+    <div class="social-header">
+      <div class="social-title">Story 03 · Ready-to-Post Captions</div>
+      <span class="social-label">Social &amp; Internal</span>
+    </div>
+    <div class="social-tabs">
+      <button class="social-tab active" onclick="switchTab(this,'s3-insta')">Instagram</button>
+      <button class="social-tab" onclick="switchTab(this,'s3-linkedin')">LinkedIn</button>
+      <button class="social-tab" onclick="switchTab(this,'s3-internal')">Internal / Owners</button>
+    </div>
+
+    <div id="s3-insta" class="social-tab-content active">
+      <div class="caption-box">
+        <div class="caption-platform">Instagram · Feed Post</div>
+        <button class="copy-btn" onclick="copyCaption(this)">Copy</button>
+        <div class="caption-text">1,010 items to women rebuilding their lives after domestic situations.
+955 to children being educated out of poverty.
+525 to orphaned and street-connected youth in Bali.
+102 to mothers and children rescued from trafficking.
+33 to a single family — directed personally by village elders who knew exactly who needed them most.
+
+These aren't statistics. They're 2,625 individual acts.
+
+Every sheet, every towel, every piece of linen that left our resort in April had somewhere meaningful to go.
+
+This is what we're proud of.</div>
+        <div class="caption-hashtags">#MovenpickBali #2625Items #CommunityImpact #CircularEconomy #BaliChildren #KeeperGreen #HospitalityForGood #Bali #GivingBack</div>
+        <div class="caption-note">High-performing format for Instagram — list-style posts with a human punchline perform well. Pair with a warm, community-focused image.</div>
+      </div>
+    </div>
+
+    <div id="s3-linkedin" class="social-tab-content">
+      <div class="caption-box">
+        <div class="caption-platform">LinkedIn · Human-interest Post</div>
+        <button class="copy-btn" onclick="copyCaption(this)">Copy</button>
+        <div class="caption-text">In Balinese culture, the banjar — the local community governance unit — is built around the principle that community members care for one another.
+
+When the elders of Cemagi directed 33 items of our old resort linen to a single family they knew was living without basic necessities, they weren't following a corporate sustainability framework. They simply knew who needed it.
+
+This April, Mövenpick Resort Jimbaran Bali and Keeper placed 2,625 items of end-of-service linen across five community organisations in Bali:
+
+— 1,010 items to PKP Women Safe House
+— 955 to Bali Children Project
+— 525 to Bali Life Foundation
+— 102 to Bali Street Mums
+— 33 to a single family via Cemagi Banjar elders
+
+Total in-kind community value: IDR 24.3 million. Zero commercially sold.
+
+The linen from our resort rooms became part of lives being rebuilt. That's the outcome we were working toward.</div>
+        <div class="caption-hashtags">#CircularEconomy #CommunityImpact #Bali #ESG #HospitalityLeadership #SocialValue #MovenpickResorts #KeeperGreen</div>
+        <div class="caption-note">Strong storytelling post for LinkedIn. The banjar angle is distinctive — it grounds the programme in genuine local culture rather than corporate frameworks.</div>
+      </div>
+    </div>
+
+    <div id="s3-internal" class="social-tab-content">
+      <div class="caption-box">
+        <div class="caption-platform">Internal Communication · Staff &amp; Owners Briefing</div>
+        <button class="copy-btn" onclick="copyCaption(this)">Copy</button>
+        <div class="caption-text">We want to share where our linen went.
+
+2,625 items that left our property in April. Here's who received them:
+
+• PKP Women Safe House — 1,010 items. Women rebuilding their lives, now with proper bedding.
+• Bali Children Project — 955 items. Children being educated out of poverty. Sleeping under linen from a five-star resort.
+• Bali Life Foundation — 525 items. Orphaned and street-connected youth. A home. Now with something to sleep under.
+• Bali Street Mums — 102 items. Mothers and children being supported through crisis.
+• Cemagi Banjar — 33 items. A single family, identified by village elders as living without basic necessities. The most direct act of this whole programme.
+
+IDR 24.3 million in community in-kind value. Nothing sold.
+
+These items left our linen store and became part of lives being rebuilt. We're sharing this because we think every person on our team should know what their work made possible.</div>
+        <div class="caption-note">Excellent for a team noticeboard, all-staff email, or as a printed one-pager. The specific numbers matter here — make them real for staff.</div>
+      </div>
+
+      <div class="social-guidance">
+        <div class="guidance-title">Owner Talking Points — Story 03</div>
+        <div class="guidance-row"><div class="guidance-dot"></div><div class="guidance-text"><strong>Community licence to operate:</strong> Direct, documented community benefit builds the kind of goodwill that supports planning approvals, staff recruitment, and long-term community relations in Bali.</div></div>
+        <div class="guidance-row"><div class="guidance-dot"></div><div class="guidance-text"><strong>Guest-facing story:</strong> This is a story guests respond to. It can be featured in pre-arrival communications, in-room materials, and post-stay surveys as a differentiator.</div></div>
+        <div class="guidance-row"><div class="guidance-dot"></div><div class="guidance-text"><strong>Staff retention and pride:</strong> Team members who understand the human impact of their work are more engaged. This story should be told internally as much as externally.</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end .stories -->
+
+<!-- ─── CODA ─── -->
+<div class="coda">
+  <div class="coda-title">
+    "This is what it looks like when a hotel<br>
+    decides that <em>end of life</em><br>
+    doesn't mean the end of the story."
+  </div>
+  <div class="coda-body">
+    The Mövenpick Resort Jimbaran Bali × Keeper April 2026 programme was not a pilot, not a PR exercise, and not a carbon offset. It was a decision — made by a hotel that chose to lead — to treat 2,625 items of used linen as a resource rather than a liability, and to place that resource where it would do the most human good, in a place facing a genuine waste crisis, at a moment when the circularity gap has never been wider.
+    <br><br>
+    Mövenpick showed what it looks like when a global hospitality brand takes local responsibility seriously. This is replicable. Keeper is working with hotels across Asia-Pacific to make it the default. If your property is ready to follow Mövenpick's lead, start here.
+  </div>
+  <div class="coda-links">
+    <a href="https://www.keeper.green" class="coda-link" target="_blank" rel="noopener">keeper.green →</a>
+    <a href="https://www.circularity-gap.world" class="coda-link" target="_blank" rel="noopener">Circularity Gap Report 2026 →</a>
+    <a href="https://thediplomat.com/2026/04/a-good-ban-done-wrong-how-to-accelerate-lasting-and-just-solutions-amid-balis-waste-crisis/" class="coda-link" target="_blank" rel="noopener">Bali Waste Crisis →</a>
+  </div>
+</div>
+
+<!-- ─── SOCIAL USAGE GUIDE ─── -->
+<div class="usage-guide">
+  <div class="usage-eyebrow">How to use this document</div>
+  <div class="usage-title">A guide for <em>posting, sharing,</em><br>and briefing your teams</div>
+  <div class="usage-grid">
+    <div class="usage-card">
+      <div class="usage-card-title">Instagram</div>
+      <div class="usage-card-body">
+        <strong>Best format:</strong> Single image post with caption, or a 3–5 slide carousel.<br><br>
+        <strong>Story 01</strong> works with a stat graphic (6.9% / 100%).<br>
+        <strong>Story 02</strong> works with a Bali landscape or aerial — lean into the place.<br>
+        <strong>Story 03</strong> works best with a warm community or team image. The list format performs well in Reels caption overlays.<br><br>
+        Post across 3–5 days, one story per day, for a campaign sequence. Use Stories to link to the full report.
+      </div>
+    </div>
+    <div class="usage-card">
+      <div class="usage-card-title">LinkedIn</div>
+      <div class="usage-card-body">
+        <strong>Best format:</strong> Text-led post, 150–300 words. No need to be short.<br><br>
+        LinkedIn rewards substantive content. The captions here are written in full — use them as-is or trim to your voice.<br><br>
+        <strong>Who should post:</strong> GM, Director of Sustainability, Owners, or the brand account. Personal posts (GM voice) typically outperform brand posts by 3–5x on LinkedIn.<br><br>
+        Tag @KeeperGreen and Mövenpick brand account where possible.
+      </div>
+    </div>
+    <div class="usage-card">
+      <div class="usage-card-title">Internal &amp; Owners</div>
+      <div class="usage-card-body">
+        <strong>Staff:</strong> Share via all-staff email, team WhatsApp group, or internal noticeboard. Story 03 (the human impact) tends to land best with teams who worked on the programme directly.<br><br>
+        <strong>Owners:</strong> The owner talking points in each panel address ESG positioning, cost, risk, and replication. Suitable for quarterly owner briefings or direct email from GM.<br><br>
+        <strong>Accor/brand reporting:</strong> Stats are verified and sourced. Safe to include in brand ESG reporting with citation to Keeper ESG Impact Report April 2026.
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="pg-footer">
+  <span style="font-family:'Barlow Condensed',sans-serif;font-weight:700;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:rgba(246,243,237,.35);">Mövenpick Resort Jimbaran Bali × Keeper · April 2026</span>
+  <div class="footer-note">
+    Data: Keeper ESG Impact Report April 2026 · Carbon: WRAP CarbonWARM2 0.492 kg CO₂e/kg<br>
+    Circularity: Circle Economy Foundation Circularity Gap Report 2026 · Overshoot: Global Footprint Network Earth Overshoot Day 2025 · keeper.green
+  </div>
+</div>
+
+<script>
+function switchTab(btn, contentId) {
+  // Find the parent social-panel-inner
+  const panel = btn.closest('.social-panel-inner');
+  // Deactivate all tabs and content in this panel
+  panel.querySelectorAll('.social-tab').forEach(t => t.classList.remove('active'));
+  panel.querySelectorAll('.social-tab-content').forEach(c => c.classList.remove('active'));
+  // Activate selected
+  btn.classList.add('active');
+  document.getElementById(contentId).classList.add('active');
+}
+
+function copyCaption(btn) {
+  const box = btn.closest('.caption-box');
+  const text = box.querySelector('.caption-text').innerText;
+  const hashtags = box.querySelector('.caption-hashtags');
+  const full = text + (hashtags ? '\n\n' + hashtags.innerText : '');
+  navigator.clipboard.writeText(full).then(() => {
+    btn.textContent = 'Copied';
+    btn.classList.add('copied');
+    setTimeout(() => {
+      btn.textContent = 'Copy';
+      btn.classList.remove('copied');
+    }, 2000);
+  });
+}
+</script>
+</body>
+</html>
